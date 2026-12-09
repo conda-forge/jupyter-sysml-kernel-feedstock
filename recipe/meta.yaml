@@ -1,7 +1,7 @@
 {% set name = "jupyter-sysml-kernel" %}
-{% set semver = "0.63.1" %}
-{% set calver = "2026-09.1" %}
-{% set sha256 = "2ab938037b8d3a02a3518019b6e81b356a994f4a5214727bfedcfd64bad25415" %}
+{% set semver = "0.64.0" %}
+{% set calver = "2026-10" %}
+{% set sha256 = "f6d1a50d1446396c8a1c060d84a448fbb498f178ceea99d7e232a50354afa7ac" %}
 
 package:
   name: {{ name|lower }}
